@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Father - Tutoriais para Tudo na Vida</title>
+    <meta name="description" content="Descubra milhares de tutoriais para todas as áreas da vida. Aprenda, compartilhe e cresça com a comunidade Web Father.">
+    <meta name="keywords" content="tutoriais, aprender, compartilhar, comunidade, desenvolvimento, culinária, fitness, finanças, arte, música">
+    <meta name="author" content="Web Father Team">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="[URL_DA_SUA_PAGINA_PRINCIPAL]">
+    <meta property="og:title" content="Web Father - Tutoriais para Tudo na Vida">
+    <meta property="og:description" content="Descubra milhares de tutoriais para todas as áreas da vida. Aprenda, compartilhe e cresça com a comunidade Web Father.">
+    <meta property="og:image" content="[URL_DA_IMAGEM_DE_PREVISUALIZACAO]">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="[URL_DA_SUA_PAGINA_PRINCIPAL]">
+    <meta property="twitter:title" content="Web Father - Tutoriais para Tudo na Vida">
+    <meta property="twitter:description" content="Descubra milhares de tutoriais para todas as áreas da vida. Aprenda, compartilhe e cresça com a comunidade Web Father.">
+    <meta property="twitter:image" content="[URL_DA_IMAGEM_DE_PREVISUALIZACAO]">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="[URL_DO_FAVICON]" type="image/x-icon">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <nav class="cabecalho__navegacao" aria-label="Navegação principal">
+            <a href="/" class="cabecalho__logo" aria-label="Página inicial Web Father">
+                <i class="fas fa-graduation-cap cabecalho__logo-icone" aria-hidden="true"></i>
+                <span class="cabecalho__logo-texto">Web Father</span>
+            </a>
+            
+            <div class="cabecalho__busca" role="search">
+                <form class="busca-formulario">
+                    <label for="campoBusca" class="sr-only">Buscar tutoriais</label>
+                    <input type="search" id="campoBusca" class="busca-formulario__campo" placeholder="Buscar tutoriais..." aria-label="Campo de busca de tutoriais">
+                    <button type="submit" class="busca-formulario__botao" aria-label="Realizar busca">
+                        <i class="fas fa-search busca-formulario__icone" aria-hidden="true"></i>
+                    </button>
+                </form>
+            </div>
+            
+            <div class="cabecalho__menu">
+                <a href="#" class="cabecalho__link" aria-label="Explorar tutoriais">Explorar</a>
+                <a href="#" class="cabecalho__link" aria-label="Ver meus tutoriais">Meus Tutoriais</a>
+                <a href="#" class="cabecalho__link" aria-label="Ver tutoriais favoritos">Favoritos</a>
+                <div class="menu-usuario" role="menu" aria-label="Menu do usuário">
+                    <img src="https://placehold.co/40x40" alt="Foto de perfil do usuário João Silva" class="menu-usuario__avatar">
+                    <span class="menu-usuario__nome">João Silva</span>
+                    <i class="fas fa-chevron-down menu-usuario__icone" aria-hidden="true"></i>
+                    <!-- Menu dropdown (oculto por padrão) -->
+                    <ul class="menu-usuario__dropdown" role="menu">
+                        <li role="none"><a href="#" role="menuitem" class="menu-usuario__dropdown-item">Meu Perfil</a></li>
+                        <li role="none"><a href="#" role="menuitem" class="menu-usuario__dropdown-item">Configurações</a></li>
+                        <li role="none"><a href="#" role="menuitem" class="menu-usuario__dropdown-item">Sair</a></li>
+                    </ul>
+                </div>
+                <button class="botao botao--primario cabecalho__botao-criar" aria-label="Criar novo tutorial">
+                    <i class="fas fa-plus cabecalho__botao-icone" aria-hidden="true"></i> Criar Tutorial
+                </button>
+            </div>
+            
+            <button class="cabecalho__botao-menu-mobile" aria-label="Abrir menu mobile" aria-expanded="false">
+                <i class="fas fa-bars cabecalho__botao-menu-mobile-icone" aria-hidden="true"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="conteudo-principal">
+        <!-- Banner Hero -->
+        <section class="banner-hero">
+            <div class="banner-hero__conteudo">
+                <h2 class="banner-hero__titulo">Aprenda qualquer coisa, em qualquer lugar</h2>
+                <p class="banner-hero__descricao">Descubra milhares de tutoriais para todas as áreas da vida. De culinária a programação, de finanças a fitness - temos tudo o que você precisa!</p>
+                <div class="banner-hero__acoes">
+                    <button class="botao botao--primario botao--grande" aria-label="Explorar todos os tutoriais">Explorar Tutoriais</button>
+                    <button class="botao botao--secundario botao--grande" aria-label="Publicar seu próprio tutorial">Publicar Tutorial</button>
+                </div>
+                <div class="banner-hero__estatisticas">
+                    <div class="estatistica">
+                        <span class="estatistica__numero">25K+</span>
+                        <span class="estatistica__rotulo">Tutoriais</span>
+                    </div>
+                    <div class="estatistica">
+                        <span class="estatistica__numero">500K+</span>
+                        <span class="estatistica__rotulo">Usuários</span>
+                    </div>
+                    <div class="estatistica">
+                        <span class="estatistica__numero">120+</span>
+                        <span class="estatistica__rotulo">Categorias</span>
+                    </div>
+                </div>
+            </div>
+            <div class="banner-hero__imagem">
+                <img src="https://placehold.co/600x400" alt="Ilustração de pessoas aprendendo e compartilhando conhecimento em diversas áreas" class="banner-hero__img">
+            </div>
+        </section>
+
+        <!-- Seção de Categorias -->
+        <section class="secao-categorias">
+            <div class="cabecalho-secao">
+                <h2 class="cabecalho-secao__titulo">Explore por Categoria</h2>
+                <a href="#" class="cabecalho-secao__link-ver-todos" aria-label="Ver todas as categorias">Ver todas</a>
+            </div>
+            <div class="grade-categorias">
+                <a href="#" class="card-categoria" aria-label="Ver tutoriais de Tecnologia">
+                    <div class="card-categoria__icone">
+                        <i class="fas fa-code" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="card-categoria__nome">Tecnologia</h3>
+                    <p class="card-categoria__contagem">5.2K tutoriais</p>
+                </a>
+                <a href="#" class="card-categoria" aria-label="Ver tutoriais de Culinária">
+                    <div class="card-categoria__icone">
+                        <i class="fas fa-utensils" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="card-categoria__nome">Culinária</h3>
+                    <p class="card-categoria__contagem">3.8K tutoriais</p>
+                </a>
+                <a href="#" class="card-categoria" aria-label="Ver tutoriais de Fitness">
+                    <div class="card-categoria__icone">
+                        <i class="fas fa-dumbbell" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="card-categoria__nome">Fitness</h3>
+                    <p class="card-categoria__contagem">2.7K tutoriais</p>
+                </a>
+                <a href="#" class="card-categoria" aria-label="Ver tutoriais de Finanças">
+                    <div class="card-categoria__icone">
+                        <i class="fas fa-money-bill-wave" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="card-categoria__nome">Finanças</h3>
+                    <p class="card-categoria__contagem">1.9K tutoriais</p>
+                </a>
+                <a href="#" class="card-categoria" aria-label="Ver tutoriais de Arte & Design">
+                    <div class="card-categoria__icone">
+                        <i class="fas fa-paint-brush" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="card-categoria__nome">Arte & Design</h3>
+                    <p class="card-categoria__contagem">1.5K tutoriais</p>
+                </a>
+                <a href="#" class="card-categoria" aria-label="Ver tutoriais de Música">
+                    <div class="card-categoria__icone">
+                        <i class="fas fa-music" aria-hidden="true"></i>
+                    </div>
+                    <h3 class="card-categoria__nome">Música</h3>
+                    <p class="card-categoria__contagem">1.2K tutoriais</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Tutoriais em Destaque -->
+        <section class="secao-tutoriais-destaque">
+            <div class="cabecalho-secao">
+                <h2 class="cabecalho-secao__titulo">Tutoriais em Destaque</h2>
+                <a href="#" class="cabecalho-secao__link-ver-todos" aria-label="Ver todos os tutoriais em destaque">Ver todos</a>
+            </div>
+            <div class="grade-tutoriais">
+                <article class="card-tutorial">
+                    <a href="#" class="card-tutorial__link" aria-label="Ver tutorial: Massas Caseiras: Do Zero ao Prato em 30 Minutos">
+                        <div class="card-tutorial__imagem-container">
+                            <img src="https://placehold.co/400x200" alt="Tutorial de como fazer massas caseiras passo a passo com farinha e ovos" class="card-tutorial__imagem">
+                            <span class="card-tutorial__dificuldade card-tutorial__dificuldade--facil">Fácil</span>
+                        </div>
+                        <div class="card-tutorial__conteudo">
+                            <div class="card-tutorial__meta">
+                                <span class="card-tutorial__autor">Por Carlos Cozinha</span>
+                                <time datetime="2023-11-12" class="card-tutorial__data">12 Nov 2023</time>
+                            </div>
+                            <h3 class="card-tutorial__titulo">Massas Caseiras: Do Zero ao Prato em 30 Minutos</h3>
+                            <p class="card-tutorial__descricao">Aprenda a fazer massas frescas incríveis com ingredientes simples da sua cozinha.</p>
+                            <div class="card-tutorial__estatisticas">
+                                <span class="card-tutorial__estatistica"><i class="far fa-clock" aria-hidden="true"></i> 30 min</span>
+                                <span class="card-tutorial__estatistica"><i class="far fa-thumbs-up" aria-hidden="true"></i> 94%</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+                <article class="card-tutorial">
+                    <a href="#" class="card-tutorial__link" aria-label="Ver tutorial: Investindo para Iniciantes: Guia Prático">
+                        <div class="card-tutorial__imagem-container">
+                            <img src="https://placehold.co/400x200" alt="Tutorial de investimentos para iniciantes com gráficos e setas ascendentes" class="card-tutorial__imagem">
+                            <span class="card-tutorial__dificuldade card-tutorial__dificuldade--medio">Intermediário</span>
+                        </div>
+                        <div class="card-tutorial__conteudo">
+                            <div class="card-tutorial__meta">
+                                <span class="card-tutorial__autor">Por Maria Investe</span>
+                                <time datetime="2023-12-05" class="card-tutorial__data">5 Dez 2023</time>
+                            </div>
+                            <h3 class="card-tutorial__titulo">Investindo para Iniciantes: Guia Prático</h3>
+                            <p class="card-tutorial__descricao">Comece a investir com pouco dinheiro e construa seu patrimônio passo a passo.</p>
+                            <div class="card-tutorial__estatisticas">
+                                <span class="card-tutorial__estatistica"><i class="far fa-clock" aria-hidden="true"></i> 45 min</span>
+                                <span class="card-tutorial__estatistica"><i class="far fa-thumbs-up" aria-hidden="true"></i> 98%</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+                <article class="card-tutorial">
+                    <a href="#" class="card-tutorial__link" aria-label="Ver tutorial: Yoga em Casa: 7 Dias para Mais Flexibilidade">
+                        <div class="card-tutorial__imagem-container">
+                            <img src="https://placehold.co/400x200" alt="Tutorial de ioga para iniciantes com poses básicas alongamento" class="card-tutorial__imagem">
+                            <span class="card-tutorial__dificuldade card-tutorial__dificuldade--facil">Fácil</span>
+                        </div>
+                        <div class="card-tutorial__conteudo">
+                            <div class="card-tutorial__meta">
+                                <span class="card-tutorial__autor">Por Ana Yoga</span>
+                                <time datetime="2023-10-18" class="card-tutorial__data">18 Out 2023</time>
+                            </div>
+                            <h3 class="card-tutorial__titulo">Yoga em Casa: 7 Dias para Mais Flexibilidade</h3>
+                            <p class="card-tutorial__descricao">Sequência simples de yoga para iniciantes melhorarem flexibilidade e reduzirem estresse.</p>
+                            <div class="card-tutorial__estatisticas">
+                                <span class="card-tutorial__estatistica"><i class="far fa-clock" aria-hidden="true"></i> 20 min</span>
+                                <span class="card-tutorial__estatistica"><i class="far fa-thumbs-up" aria-hidden="true"></i> 96%</span>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Tutoriais Recentes -->
+        <section class="secao-tutoriais-recentes">
+            <div class="cabecalho-secao">
+                <h2 class="cabecalho-secao__titulo">Tutoriais Recentes</h2>
+                <div class="filtro-opcoes" role="group" aria-label="Filtrar tutoriais recentes">
+                    <button class="filtro-opcoes__botao filtro-opcoes__botao--ativo" data-categoria="Todos" aria-pressed="true">Todos</button>
+                    <button class="filtro-opcoes__botao" data-categoria="Tecnologia" aria-pressed="false">Tecnologia</button>
+                    <button class="filtro-opcoes__botao" data-categoria="Culinária" aria-pressed="false">Culinária</button>
+                    <button class="filtro-opcoes__botao" data-categoria="Saúde" aria-pressed="false">Saúde</button>
+                </div>
+            </div>
+            <div class="lista-tutoriais">
+                <article class="item-tutorial">
+                    <div class="item-tutorial__informacoes">
+                        <h3 class="item-tutorial__titulo">Como Consertar Vazamentos em Casa - Guia Completo</h3>
+                        <p class="item-tutorial__descricao">Aprenda a identificar e consertar os vazamentos mais comuns em residências sem precisar chamar um encanador.</p>
+                        <div class="item-tutorial__meta">
+                            <span class="item-tutorial__categoria">Casa & Reparos</span>
+                            <span class="item-tutorial__duracao"><i class="far fa-clock" aria-hidden="true"></i> 35 min</span>
+                            <span class="item-tutorial__autor">Por Roberto Reformas</span>
+                        </div>
+                    </div>
+                    <div class="item-tutorial__acoes">
+                        <button class="botao-acao" data-acao="favoritar" aria-label="Adicionar aos favoritos"><i class="far fa-bookmark" aria-hidden="true"></i></button>
+                        <button class="botao-acao" data-acao="curtir" aria-label="Curtir tutorial"><i class="far fa-thumbs-up" aria-hidden="true"></i></button>
+                    </div>
+                </article>
+                <article class="item-tutorial">
+                    <div class="item-tutorial__informacoes">
+                        <h3 class="item-tutorial__titulo">Fotografia com Smartphone: Domine Sua Câmera</h3>
+                        <p class="item-tutorial__descricao">Técnicas profissionais para tirar fotos incríveis usando apenas o seu smartphone.</p>
+                        <div class="item-tutorial__meta">
+                            <span class="item-tutorial__categoria">Fotografia</span>
+                            <span class="item-tutorial__duracao"><i class="far fa-clock" aria-hidden="true"></i> 28 min</span>
+                            <span class="item-tutorial__autor">Por Paula Photos</span>
+                        </div>
+                    </div>
+                    <div class="item-tutorial__acoes">
+                        <button class="botao-acao" data-acao="favoritar" aria-label="Adicionar aos favoritos"><i class="far fa-bookmark" aria-hidden="true"></i></button>
+                        <button class="botao-acao" data-acao="curtir" aria-label="Curtir tutorial"><i class="far fa-thumbs-up" aria-hidden="true"></i></button>
+                    </div>
+                </article>
+                <article class="item-tutorial">
+                    <div class="item-tutorial__informacoes">
+                        <h3 class="item-tutorial__titulo">Introdução ao JavaScript Moderno</h3>
+                        <p class="item-tutorial__descricao">Fundamentos da linguagem JavaScript com foco nas funcionalidades mais recentes do ECMAScript.</p>
+                        <div class="item-tutorial__meta">
+                            <span class="item-tutorial__categoria">Programação</span>
+                            <span class="item-tutorial__duracao"><i class="far fa-clock" aria-hidden="true"></i> 42 min</span>
+                            <span class="item-tutorial__autor">Por Dev Carlos</span>
+                        </div>
+                    </div>
+                    <div class="item-tutorial__acoes">
+                        <button class="botao-acao" data-acao="favoritar" aria-label="Adicionar aos favoritos"><i class="far fa-bookmark" aria-hidden="true"></i></button>
+                        <button class="botao-acao" data-acao="curtir" aria-label="Curtir tutorial"><i class="far fa-thumbs-up" aria-hidden="true"></i></button>
+                    </div>
+                </article>
+                <article class="item-tutorial">
+                    <div class="item-tutorial__informacoes">
+                        <h3 class="item-tutorial__titulo">Meditação para Ansiedade: Técnicas Comprovadas</h3>
+                        <p class="item-tutorial__descricao">Pratique meditações guiadas específicas para reduzir ansiedade e estresse no dia a dia.</p>
+                        <div class="item-tutorial__meta">
+                            <span class="item-tutorial__categoria">Bem-Estar</span>
+                            <span class="item-tutorial__duracao"><i class="far fa-clock" aria-hidden="true"></i> 15 min</span>
+                            <span class="item-tutorial__autor">Por Mente Sã</span>
+                        </div>
+                    </div>
+                    <div class="item-tutorial__acoes">
+                        <button class="botao-acao" data-acao="favoritar" aria-label="Adicionar aos favoritos"><i class="far fa-bookmark" aria-hidden="true"></i></button>
+                        <button class="botao-acao" data-acao="curtir" aria-label="Curtir tutorial"><i class="far fa-thumbs-up" aria-hidden="true"></i></button>
+                    </div>
+                </article>
+            </div>
+            <div class="container-carregar-mais">
+                <button class="botao botao--contorno" id="botaoCarregarMais" aria-label="Carregar mais tutoriais">Carregar Mais Tutoriais</button>
+            </div>
+        </section>
+
+        <!-- CTA para Criar Tutorial -->
+        <section class="secao-cta-criar">
+            <div class="secao-cta-criar__conteudo">
+                <h2 class="secao-cta-criar__titulo">Compartilhe seu conhecimento</h2>
+                <p class="secao-cta-criar__descricao">Ajude milhares de pessoas compartilhando suas habilidades e experiências com a comunidade Web Father.</p>
+                <button class="botao botao--primario botao--grande" aria-label="Criar um novo tutorial">Criar Tutorial</button>
+            </div>
+            <div class="secao-cta-criar__imagem">
+                <img src="https://placehold.co/500x300" alt="Ilustração de pessoas colaborando e compartilhando conhecimento em uma comunidade diversa" class="secao-cta-criar__img">
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="rodape__conteudo">
+            <div class="rodape__secao">
+                <h3 class="rodape__titulo">Web Father</h3>
+                <p class="rodape__descricao">A plataforma definitiva para aprender e compartilhar conhecimento sobre qualquer assunto.</p>
+                <div class="redes-sociais">
+                    <a href="#" class="redes-sociais__link" aria-label="Nossa página no Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                    <a href="#" class="redes-sociais__link" aria-label="Nosso perfil no Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                    <a href="#" class="redes-sociais__link" aria-label="Nosso perfil no Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#" class="redes-sociais__link" aria-label="Nosso canal no YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            <div class="rodape__secao">
+                <h4 class="rodape__subtitulo">Produto</h4>
+                <ul class="rodape__lista-links">
+                    <li><a href="#" class="rodape__link">Explorar</a></li>
+                    <li><a href="#" class="rodape__link">Categorias</a></li>
+                    <li><a href="#" class="rodape__link">Criar Tutorial</a></li>
+                    <li><a href="#" class="rodape__link">Para Educadores</a></li>
+                </ul>
+            </div>
+            <div class="rodape__secao">
+                <h4 class="rodape__subtitulo">Comunidade</h4>
+                <ul class="rodape__lista-links">
+                    <li><a href="#" class="rodape__link">Instrutores</a></li>
+                    <li><a href="#" class="rodape__link">Estudantes</a></li>
+                    <li><a href="#" class="rodape__link">Eventos</a></li>
+                    <li><a href="#" class="rodape__link">Blog</a></li>
+                </ul>
+            </div>
+            <div class="rodape__secao">
+                <h4 class="rodape__subtitulo">Suporte</h4>
+                <ul class="rodape__lista-links">
+                    <li><a href="#" class="rodape__link">Ajuda</a></li>
+                    <li><a href="#" class="rodape__link">Contato</a></li>
+                    <li><a href="#" class="rodape__link">FAQ</a></li>
+                    <li><a href="#" class="rodape__link">Termos de Uso</a></li>
+                </ul>
+            </div>
+            <div class="rodape__secao">
+                <h4 class="rodape__subtitulo">Inscreva-se</h4>
+                <p class="rodape__newsletter-texto">Receba as atualizações e novos tutoriais</p>
+                <form class="formulario-newsletter">
+                    <label for="emailNewsletter" class="sr-only">Seu e-mail para newsletter</label>
+                    <input type="email" id="emailNewsletter" placeholder="Seu e-mail" class="formulario-newsletter__campo" required aria-label="Campo de e-mail para newsletter">
+                    <button type="submit" class="formulario-newsletter__botao" aria-label="Inscrever-se na newsletter">Inscrever</button>
+                    <span class="formulario-newsletter__erro" aria-live="polite"></span>
+                </form>
+            </div>
+        </div>
+        <div class="rodape__fundo">
+            <p>&copy; 2023 Web Father. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

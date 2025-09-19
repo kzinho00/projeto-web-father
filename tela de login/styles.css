@@ -1,0 +1,424 @@
+/* Variáveis CSS */
+:root {
+    --cor-primaria: #2563eb;
+    --cor-primaria-escura: #1e40af;
+    --cor-texto-principal: #334155;
+    --cor-texto-secundario: #64748b;
+    --cor-fundo-pagina: #f8fafc;
+    --cor-borda: #d1d5db;
+    --cor-sombra: rgba(0, 0, 0, 0.1);
+    --cor-foco: rgba(37, 99, 235, 0.1);
+    --cor-logo-gradiente-inicio: #fbbf24;
+    --cor-logo-gradiente-fim: #f59e0b;
+    --cor-divisor: #e2e8f0;
+
+    --espacamento-pequeno: 8px;
+    --espacamento-medio: 14px;
+    --espacamento-grande: 16px;
+    --espacamento-extra-grande: 20px;
+    --espacamento-secao: 30px;
+    --espacamento-secao-maior: 40px;
+    --espacamento-secao-enorme: 50px;
+
+    --tamanho-fonte-base: 1rem; /* 16px */
+    --tamanho-fonte-pequena: 0.9rem;
+    --tamanho-fonte-media: 0.95rem;
+    --tamanho-fonte-grande: 1.1rem;
+    --tamanho-fonte-titulo-secao: 1.7rem;
+    --tamanho-fonte-titulo-principal: 2.5rem;
+    --tamanho-fonte-logo: 2rem;
+
+    --peso-fonte-normal: 400;
+    --peso-fonte-medio: 500;
+    --peso-fonte-semi-negrito: 600;
+    --peso-fonte-negrito: 700;
+    --peso-fonte-extra-negrito: 800;
+
+    --borda-arredondada-pequena: 4px;
+    --borda-arredondada-media: 8px;
+    --borda-arredondada-grande: 12px;
+
+    --transicao-padrao: all 0.3s ease;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--cor-fundo-pagina);
+    color: var(--cor-texto-principal);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1.6;
+}
+
+/* Layout principal da página de login */
+.pagina-login {
+    display: flex;
+    width: 100%;
+    max-width: 1100px;
+    height: 650px;
+    background: white;
+    border-radius: var(--borda-arredondada-grande);
+    overflow: hidden;
+    box-shadow: 0 10px 25px var(--cor-sombra);
+}
+
+/* Seção esquerda (boas-vindas) */
+.pagina-login__secao-esquerda {
+    flex: 1;
+    background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-primaria-escura) 100%);
+    color: white;
+    padding: var(--espacamento-secao-enorme);
+    display: flex;
+    align-items: center;
+}
+
+.conteudo-boas-vindas__titulo {
+    font-size: var(--tamanho-fonte-titulo-principal);
+    font-weight: var(--peso-fonte-negrito);
+    margin-bottom: var(--espacamento-extra-grande);
+}
+
+.conteudo-boas-vindas__logo-texto {
+    font-weight: var(--peso-fonte-extra-negrito);
+    background: linear-gradient(90deg, var(--cor-logo-gradiente-inicio), var(--cor-logo-gradiente-fim));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.conteudo-boas-vindas__descricao {
+    font-size: var(--tamanho-fonte-grande);
+    line-height: 1.6;
+    margin-bottom: var(--espacamento-secao-maior);
+    opacity: 0.9;
+}
+
+.lista-recursos {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacamento-extra-grande);
+    list-style: none; /* Remover marcadores de lista */
+}
+
+.lista-recursos__item {
+    display: flex;
+    align-items: center;
+    gap: var(--espacamento-grande);
+}
+
+.lista-recursos__icone {
+    font-size: 1.5rem; /* Tamanho fixo para ícones */
+    width: var(--espacamento-secao-maior);
+    height: var(--espacamento-secao-maior);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lista-recursos__texto {
+    font-size: var(--tamanho-fonte-base);
+    font-weight: var(--peso-fonte-medio);
+}
+
+/* Seção direita (formulário de login) */
+.pagina-login__secao-direita {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--espacamento-secao);
+}
+
+.container-formulario-login {
+    width: 100%;
+    max-width: 400px;
+}
+
+.logo-empresa {
+    text-align: center;
+    margin-bottom: var(--espacamento-secao);
+}
+
+.logo-empresa__titulo {
+    font-size: var(--tamanho-fonte-logo);
+    font-weight: var(--peso-fonte-extra-negrito);
+    color: var(--cor-primaria);
+}
+
+.container-formulario-login__titulo {
+    font-size: var(--tamanho-fonte-titulo-secao);
+    font-weight: var(--peso-fonte-negrito);
+    margin-bottom: var(--espacamento-pequeno);
+    color: var(--cor-texto-principal);
+}
+
+.container-formulario-login__subtitulo {
+    color: var(--cor-texto-secundario);
+    margin-bottom: var(--espacamento-secao);
+}
+
+/* Formulário */
+.formulario-login {
+    margin-bottom: var(--espacamento-secao);
+}
+
+.grupo-formulario {
+    margin-bottom: var(--espacamento-extra-grande);
+    position: relative; /* Para posicionar a mensagem de erro */
+}
+
+.grupo-formulario__rotulo {
+    display: block;
+    font-weight: var(--peso-fonte-medio);
+    margin-bottom: var(--espacamento-pequeno);
+    color: var(--cor-texto-principal);
+}
+
+.grupo-formulario__campo {
+    width: 100%;
+    padding: var(--espacamento-medio) var(--espacamento-grande);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--borda-arredondada-media);
+    font-size: var(--tamanho-fonte-base);
+    transition: var(--transicao-padrao);
+}
+
+.grupo-formulario__campo:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 0 3px var(--cor-foco);
+}
+
+.grupo-formulario__campo.campo--invalido {
+    border-color: #e74c3c; /* Cor de erro */
+}
+
+.grupo-formulario__erro {
+    color: #e74c3c; /* Cor de erro */
+    font-size: var(--tamanho-fonte-pequena);
+    margin-top: var(--espacamento-pequeno);
+    display: block;
+    position: absolute;
+    bottom: -1.5rem; /* Ajuste para posicionar abaixo do campo */
+    left: 0;
+}
+
+.formulario-login__link-esqueci-senha {
+    display: block;
+    text-align: right;
+    margin-top: var(--espacamento-pequeno);
+    font-size: var(--tamanho-fonte-pequena);
+    color: var(--cor-primaria);
+    text-decoration: none;
+}
+
+.formulario-login__link-esqueci-senha:hover {
+    text-decoration: underline;
+}
+
+.opcoes-formulario {
+    margin-bottom: var(--espacamento-extra-grande);
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-size: var(--tamanho-fonte-media);
+    color: var(--cor-texto-principal);
+}
+
+.checkbox-container__input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.checkbox-container__checkmark {
+    height: 1.125rem; /* 18px */
+    width: 1.125rem; /* 18px */
+    background-color: #fff;
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--borda-arredondada-pequena);
+    margin-right: var(--espacamento-pequeno);
+    position: relative;
+    flex-shrink: 0; /* Evita que o checkmark encolha */
+}
+
+.checkbox-container__input:checked ~ .checkbox-container__checkmark {
+    background-color: var(--cor-primaria);
+    border-color: var(--cor-primaria);
+}
+
+.checkbox-container__checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.checkbox-container__input:checked ~ .checkbox-container__checkmark:after {
+    display: block;
+}
+
+.checkbox-container__checkmark:after {
+    left: 0.375rem; /* 6px */
+    top: 0.125rem; /* 2px */
+    width: 0.25rem; /* 4px */
+    height: 0.5rem; /* 8px */
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Botões */
+.botao {
+    padding: var(--espacamento-medio) var(--espacamento-extra-grande);
+    border: none;
+    border-radius: var(--borda-arredondada-media);
+    font-size: var(--tamanho-fonte-base);
+    font-weight: var(--peso-fonte-semi-negrito);
+    cursor: pointer;
+    transition: var(--transicao-padrao);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--espacamento-pequeno);
+    text-decoration: none; /* Para botões que podem ser links */
+}
+
+.botao--primario {
+    background-color: var(--cor-primaria);
+    color: white;
+}
+
+.botao--primario:hover {
+    background-color: var(--cor-primaria-escura);
+}
+
+.botao--completo {
+    width: 100%;
+}
+
+.divisor {
+    display: flex;
+    align-items: center;
+    margin: var(--espacamento-secao) 0;
+    color: var(--cor-texto-secundario);
+}
+
+.divisor::before,
+.divisor::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: var(--cor-divisor);
+}
+
+.divisor__texto {
+    padding: 0 var(--espacamento-grande);
+    font-size: var(--tamanho-fonte-pequena);
+}
+
+.login-social {
+    display: flex;
+    gap: var(--espacamento-grande);
+    margin-bottom: var(--espacamento-secao);
+}
+
+.botao--social {
+    flex: 1;
+    padding: var(--espacamento-medio);
+    border: 1px solid var(--cor-borda);
+    background: white;
+    color: var(--cor-texto-principal);
+}
+
+.botao--social:hover {
+    background-color: var(--cor-fundo-pagina);
+    border-color: var(--cor-texto-secundario);
+}
+
+.botao--social__icone {
+    width: 1.5rem; /* 24px */
+    height: 1.5rem; /* 24px */
+    object-fit: contain;
+}
+
+.link-cadastro {
+    text-align: center;
+    font-size: var(--tamanho-fonte-media);
+    color: var(--cor-texto-principal);
+}
+
+.link-cadastro__link {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-weight: var(--peso-fonte-medio);
+}
+
+.link-cadastro__link:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade */
+@media (max-width: 900px) {
+    .pagina-login {
+        flex-direction: column;
+        height: auto;
+        margin: var(--espacamento-extra-grande);
+    }
+    
+    .pagina-login__secao-esquerda {
+        padding: var(--espacamento-secao);
+        text-align: center;
+    }
+
+    .conteudo-boas-vindas__titulo {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-social {
+        flex-direction: column;
+    }
+    
+    .conteudo-boas-vindas__titulo {
+        font-size: 1.8rem;
+    }
+    
+    .container-formulario-login__titulo {
+        font-size: 1.5rem;
+    }
+
+    .pagina-login__secao-esquerda {
+        padding: var(--espacamento-extra-grande);
+    }
+
+    .pagina-login__secao-direita {
+        padding: var(--espacamento-extra-grande);
+    }
+}
+
+/* Acessibilidade */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}

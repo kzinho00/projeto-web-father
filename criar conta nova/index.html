@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Father - Criar Conta</title>
+    <meta name="description" content="Crie sua conta no Web Father para acessar tutoriais exclusivos e compartilhar seu conhecimento.">
+    <meta name="keywords" content="criar conta, cadastro, web father, tutoriais, comunidade">
+    <meta name="author" content="Web Father Team">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="[URL_DA_SUA_PAGINA_DE_CADASTRO]">
+    <meta property="og:title" content="Web Father - Criar Conta">
+    <meta property="og:description" content="Crie sua conta no Web Father para acessar tutoriais exclusivos e compartilhar seu conhecimento.">
+    <meta property="og:image" content="[URL_DA_IMAGEM_DE_PREVISUALIZACAO]">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="[URL_DA_SUA_PAGINA_DE_CADASTRO]">
+    <meta property="twitter:title" content="Web Father - Criar Conta">
+    <meta property="twitter:description" content="Crie sua conta no Web Father para acessar tutoriais exclusivos e compartilhar seu conhecimento.">
+    <meta property="twitter:image" content="[URL_DA_IMAGEM_DE_PREVISUALIZACAO]">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="[URL_DO_FAVICON]" type="image/x-icon">
+</head>
+<body>
+    <main class="pagina-cadastro">
+        <section class="pagina-cadastro__secao-esquerda">
+            <div class="logo-empresa">
+                <i class="fas fa-graduation-cap logo-empresa__icone" aria-hidden="true"></i>
+                <h1 class="logo-empresa__titulo">Web Father</h1>
+            </div>
+            <div class="conteudo-cadastro">
+                <h2 class="conteudo-cadastro__titulo">Junte-se à nossa comunidade</h2>
+                <p class="conteudo-cadastro__descricao">Acesse milhares de tutoriais e compartilhe seu conhecimento com outros usuários.</p>
+                <ul class="lista-recursos">
+                    <li class="lista-recursos__item">
+                        <i class="fas fa-check-circle lista-recursos__icone" aria-hidden="true"></i>
+                        <span class="lista-recursos__texto">Acesso a tutoriais exclusivos</span>
+                    </li>
+                    <li class="lista-recursos__item">
+                        <i class="fas fa-check-circle lista-recursos__icone" aria-hidden="true"></i>
+                        <span class="lista-recursos__texto">Salve seus tutoriais favoritos</span>
+                    </li>
+                    <li class="lista-recursos__item">
+                        <i class="fas fa-check-circle lista-recursos__icone" aria-hidden="true"></i>
+                        <span class="lista-recursos__texto">Crie e compartilhe seus próprios tutoriais</span>
+                    </li>
+                    <li class="lista-recursos__item">
+                        <i class="fas fa-check-circle lista-recursos__icone" aria-hidden="true"></i>
+                        <span class="lista-recursos__texto">Participe de discussões da comunidade</span>
+                    </li>
+                </ul>
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/69e9163c-b1b4-4d9e-92e7-7b9fe705d506.png" alt="Ilustração de pessoas unidas em comunidade com ícones de compartilhamento" class="conteudo-cadastro__imagem">
+            </div>
+        </section>
+        
+        <section class="pagina-cadastro__secao-direita">
+            <div class="container-formulario-cadastro">
+                <div class="cabecalho-formulario">
+                    <h2 class="cabecalho-formulario__titulo">Crie sua conta</h2>
+                    <p class="cabecalho-formulario__descricao">Preencha os dados abaixo para criar sua conta.</p>
+                </div>
+                
+                <form class="formulario-cadastro" aria-labelledby="cadastro-heading">
+                    <div class="linha-formulario">
+                        <div class="grupo-formulario">
+                            <label for="nome" class="grupo-formulario__rotulo">Nome</label>
+                            <div class="campo-com-icone">
+                                <i class="fas fa-user campo-com-icone__icone" aria-hidden="true"></i>
+                                <input type="text" id="nome" class="grupo-formulario__campo" placeholder="Seu nome" required autocomplete="given-name">
+                            </div>
+                            <span class="grupo-formulario__erro" aria-live="polite"></span>
+                        </div>
+                        <div class="grupo-formulario">
+                            <label for="sobrenome" class="grupo-formulario__rotulo">Sobrenome</label>
+                            <div class="campo-com-icone">
+                                <i class="fas fa-user campo-com-icone__icone" aria-hidden="true"></i>
+                                <input type="text" id="sobrenome" class="grupo-formulario__campo" placeholder="Seu sobrenome" required autocomplete="family-name">
+                            </div>
+                            <span class="grupo-formulario__erro" aria-live="polite"></span>
+                        </div>
+                    </div>
+                    
+                    <div class="grupo-formulario">
+                        <label for="emailCadastro" class="grupo-formulario__rotulo">E-mail</label>
+                        <div class="campo-com-icone">
+                            <i class="fas fa-envelope campo-com-icone__icone" aria-hidden="true"></i>
+                            <input type="email" id="emailCadastro" class="grupo-formulario__campo" placeholder="seu@email.com" required autocomplete="email">
+                        </div>
+                        <span class="grupo-formulario__erro" aria-live="polite"></span>
+                    </div>
+                    
+                    <div class="grupo-formulario">
+                        <label for="senhaCadastro" class="grupo-formulario__rotulo">Senha</label>
+                        <div class="campo-com-icone">
+                            <i class="fas fa-lock campo-com-icone__icone" aria-hidden="true"></i>
+                            <input type="password" id="senhaCadastro" class="grupo-formulario__campo" placeholder="Sua senha" required autocomplete="new-password" aria-describedby="forcaSenhaTexto">
+                            <button type="button" class="alternar-senha" id="alternarSenha" aria-label="Mostrar ou esconder senha">
+                                <i class="fas fa-eye alternar-senha__icone" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <div class="forca-senha">
+                            <div class="forca-senha__barra" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                                <div class="forca-senha__preenchimento" id="forcaSenhaPreenchimento"></div>
+                            </div>
+                            <span class="forca-senha__texto" id="forcaSenhaTexto">Força da senha: Fraca</span>
+                        </div>
+                        <span class="grupo-formulario__erro" aria-live="polite"></span>
+                    </div>
+                    
+                    <div class="grupo-formulario">
+                        <label for="confirmarSenha" class="grupo-formulario__rotulo">Confirmar Senha</label>
+                        <div class="campo-com-icone">
+                            <i class="fas fa-lock campo-com-icone__icone" aria-hidden="true"></i>
+                            <input type="password" id="confirmarSenha" class="grupo-formulario__campo" placeholder="Confirme sua senha" required autocomplete="new-password">
+                        </div>
+                        <span class="grupo-formulario__erro" id="erroConfirmacaoSenha" aria-live="polite"></span>
+                    </div>
+                    
+                    <div class="grupo-formulario grupo-formulario--checkbox">
+                        <input type="checkbox" id="termos" class="grupo-formulario__checkbox" required>
+                        <label for="termos" class="grupo-formulario__rotulo-checkbox">Eu concordo com os <a href="#" class="link-texto">Termos de Serviço</a> e <a href="#" class="link-texto">Política de Privacidade</a></label>
+                        <span class="grupo-formulario__erro" aria-live="polite"></span>
+                    </div>
+                    
+                    <button type="submit" class="botao botao--primario botao--completo">Criar conta</button>
+                </form>
+                
+                <div class="divisor">
+                    <span class="divisor__texto">ou</span>
+                </div>
+                
+                <div class="autenticacao-social">
+                    <button class="botao botao--social botao--google" aria-label="Continuar com Google">
+                        <i class="fab fa-google botao--social__icone" aria-hidden="true"></i>
+                        Continuar com Google
+                    </button>
+                    <button class="botao botao--social botao--facebook" aria-label="Continuar com Facebook">
+                        <i class="fab fa-facebook-f botao--social__icone" aria-hidden="true"></i>
+                        Continuar com Facebook
+                    </button>
+                </div>
+                
+                <div class="links-autenticacao">
+                    <p class="links-autenticacao__texto">Já tem uma conta? <a href="../tela de login/index.html" class="links-autenticacao__link">Fazer login</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

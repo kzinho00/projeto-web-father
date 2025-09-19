@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Father - Login</title>
+    <meta name="description" content="Faça login na sua conta Web Father para acessar milhares de tutoriais e compartilhar seu conhecimento.">
+    <meta name="keywords" content="login, web father, tutoriais, desenvolvimento web, comunidade">
+    <meta name="author" content="Web Father Team">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="[URL_DA_SUA_PAGINA_DE_LOGIN]">
+    <meta property="og:title" content="Web Father - Login">
+    <meta property="og:description" content="Faça login na sua conta Web Father para acessar milhares de tutoriais e compartilhar seu conhecimento.">
+    <meta property="og:image" content="[URL_DA_IMAGEM_DE_PREVISUALIZACAO]">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="[URL_DA_SUA_PAGINA_DE_LOGIN]">
+    <meta property="twitter:title" content="Web Father - Login">
+    <meta property="twitter:description" content="Faça login na sua conta Web Father para acessar milhares de tutoriais e compartilhar seu conhecimento.">
+    <meta property="twitter:image" content="[URL_DA_IMAGEM_DE_PREVISUALIZACAO]">
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="[URL_DO_FAVICON]" type="image/x-icon">
+</head>
+<body>
+    <main class="pagina-login">
+        <section class="pagina-login__secao-esquerda">
+            <div class="conteudo-boas-vindas">
+                <h1 class="conteudo-boas-vindas__titulo">Bem-vindo ao <span class="conteudo-boas-vindas__logo-texto">Web Father</span></h1>
+                <p class="conteudo-boas-vindas__descricao">Sua plataforma definitiva para tutoriais de desenvolvimento web. Aprenda, compartilhe e cresça com nossa comunidade.</p>
+                <ul class="lista-recursos">
+                    <li class="lista-recursos__item">
+                        <div class="lista-recursos__icone" aria-hidden="true">📚</div>
+                        <span class="lista-recursos__texto">Acesse milhares de tutoriais</span>
+                    </li>
+                    <li class="lista-recursos__item">
+                        <div class="lista-recursos__icone" aria-hidden="true">🔍</div>
+                        <span class="lista-recursos__texto">Pesquise por categorias</span>
+                    </li>
+                    <li class="lista-recursos__item">
+                        <div class="lista-recursos__icone" aria-hidden="true">✏️</div>
+                        <span class="lista-recursos__texto">Compartilhe seu conhecimento</span>
+                    </li>
+                    <li class="lista-recursos__item">
+                        <div class="lista-recursos__icone" aria-hidden="true">👥</div>
+                        <span class="lista-recursos__texto">Conecte-se com outros desenvolvedores</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="pagina-login__secao-direita">
+            <div class="container-formulario-login">
+                <div class="logo-empresa">
+                    <h2 class="logo-empresa__titulo">Web Father</h2>
+                </div>
+                <h3 class="container-formulario-login__titulo">Faça login em sua conta</h3>
+                <p class="container-formulario-login__subtitulo">Digite suas credenciais para acessar seu painel</p>
+                
+                <form class="formulario-login" aria-labelledby="login-heading">
+                    <div class="grupo-formulario">
+                        <label for="emailLogin" class="grupo-formulario__rotulo">E-mail</label>
+                        <input type="email" id="emailLogin" class="grupo-formulario__campo" placeholder="seu@email.com" required autocomplete="email">
+                        <span class="grupo-formulario__erro" aria-live="polite"></span>
+                    </div>
+                    <div class="grupo-formulario">
+                        <label for="senhaLogin" class="grupo-formulario__rotulo">Senha</label>
+                        <input type="password" id="senhaLogin" class="grupo-formulario__campo" placeholder="Sua senha" required autocomplete="current-password">
+                        <span class="grupo-formulario__erro" aria-live="polite"></span>
+                        <a href="../esqueci minha senha/index.html" class="formulario-login__link-esqueci-senha">Esqueceu a senha?</a>
+                    </div>
+                    <div class="opcoes-formulario">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="lembrarMe" class="checkbox-container__input">
+                            <span class="checkbox-container__checkmark" aria-hidden="true"></span>
+                            Lembrar-me
+                        </label>
+                    </div>
+                    <button type="submit" class="botao botao--primario botao--completo">Entrar</button>
+                </form>
+                
+                <div class="divisor">
+                    <span class="divisor__texto">ou continue com</span>
+                </div>
+                
+                <div class="login-social">
+                    <button class="botao botao--social botao--google" aria-label="Entrar com Google">
+                        <img src="https://placehold.co/24x24" alt="Logo do Google" class="botao--social__icone">
+                        Google
+                    </button>
+                    <button class="botao botao--social botao--github" aria-label="Entrar com GitHub">
+                        <img src="https://placehold.co/24x24" alt="Logo do GitHub" class="botao--social__icone">
+                        GitHub
+                    </button>
+                </div>
+                
+                <div class="link-cadastro">
+                    Não tem uma conta? <a href="../criar conta nova/index.html" class="link-cadastro__link">Cadastre-se agora</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,430 @@
+/* Variáveis CSS */
+:root {
+    --cor-primaria: #4361ee;
+    --cor-primaria-escura: #3a56d4;
+    --cor-secundaria: #7209b7;
+    --cor-destaque: #f72585;
+    --cor-sucesso: #2ecc71; /* Verde para senha forte */
+    --cor-aviso: #f39c12; /* Laranja para senha média */
+    --cor-erro: #e74c3c; /* Vermelho para senha fraca/erro */
+    --cor-clara: #f8f9fa;
+    --cor-escura: #212529;
+    --cor-cinza: #6c757d;
+    --cor-cinza-claro: #e9ecef;
+    --cor-texto-principal: #343a40;
+    --cor-fundo-pagina: #f5f7fb;
+
+    --sombra-padrao: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transicao-padrao: all 0.3s ease;
+
+    --espacamento-pequeno: 8px;
+    --espacamento-medio: 10px;
+    --espacamento-grande: 15px;
+    --espacamento-extra-grande: 20px;
+    --espacamento-secao: 25px;
+    --espacamento-secao-maior: 30px;
+    --espacamento-secao-enorme: 40px;
+    --espacamento-secao-gigante: 50px;
+
+    --tamanho-fonte-base: 1rem;
+    --tamanho-fonte-pequena: 0.8rem;
+    --tamanho-fonte-media: 0.9rem;
+    --tamanho-fonte-grande: 1.1rem;
+    --tamanho-fonte-titulo-secao: 1.8rem;
+    --tamanho-fonte-titulo-principal: 2rem;
+    --tamanho-fonte-logo: 1.8rem;
+
+    --peso-fonte-normal: 400;
+    --peso-fonte-medio: 500;
+    --peso-fonte-semi-negrito: 600;
+    --peso-fonte-negrito: 700;
+
+    --borda-arredondada-pequena: 3px;
+    --borda-arredondada-media: 8px;
+    --borda-arredondada-grande: 10px;
+    --borda-arredondada-completa: 15px;
+}
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo-pagina);
+    color: var(--cor-texto-principal);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Layout principal da página de cadastro */
+.pagina-cadastro {
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+    height: 650px;
+    background: white;
+    border-radius: var(--borda-arredondada-completa);
+    overflow: hidden;
+    box-shadow: var(--sombra-padrao);
+}
+
+/* Seção esquerda (informações da comunidade) */
+.pagina-cadastro__secao-esquerda {
+    flex: 1;
+    background: linear-gradient(135deg, var(--cor-primaria) 0%, var(--cor-secundaria) 100%);
+    color: white;
+    padding: var(--espacamento-secao-enorme);
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-empresa {
+    display: flex;
+    align-items: center;
+    gap: var(--espacamento-medio);
+    font-size: var(--tamanho-fonte-logo);
+    font-weight: var(--peso-fonte-negrito);
+    margin-bottom: var(--espacamento-secao-enorme);
+}
+
+.logo-empresa__icone {
+    color: var(--cor-destaque);
+}
+
+.conteudo-cadastro {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.conteudo-cadastro__titulo {
+    font-size: var(--tamanho-fonte-titulo-principal);
+    margin-bottom: var(--espacamento-grande);
+}
+
+.conteudo-cadastro__descricao {
+    margin-bottom: var(--espacamento-secao-maior);
+    opacity: 0.9;
+}
+
+.lista-recursos {
+    margin-bottom: var(--espacamento-secao-maior);
+    list-style: none; /* Remover marcadores de lista */
+}
+
+.lista-recursos__item {
+    display: flex;
+    align-items: center;
+    gap: var(--espacamento-medio);
+    margin-bottom: var(--espacamento-grande);
+}
+
+.lista-recursos__icone {
+    color: var(--cor-destaque);
+}
+
+.conteudo-cadastro__imagem {
+    max-width: 100%;
+    border-radius: var(--borda-arredondada-grande);
+    margin-top: var(--espacamento-extra-grande);
+    height: auto; /* Garante que a imagem se ajuste */
+    object-fit: cover;
+}
+
+/* Seção direita (formulário de cadastro) */
+.pagina-cadastro__secao-direita {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--espacamento-secao-enorme);
+}
+
+.container-formulario-cadastro {
+    width: 100%;
+    max-width: 400px;
+}
+
+.cabecalho-formulario {
+    text-align: center;
+    margin-bottom: var(--espacamento-secao-maior);
+}
+
+.cabecalho-formulario__titulo {
+    font-size: var(--tamanho-fonte-titulo-secao);
+    color: var(--cor-primaria);
+    margin-bottom: var(--espacamento-medio);
+}
+
+.formulario-cadastro {
+    margin-bottom: var(--espacamento-secao-maior);
+}
+
+.linha-formulario {
+    display: flex;
+    gap: var(--espacamento-grande);
+}
+
+.linha-formulario .grupo-formulario {
+    flex: 1;
+}
+
+.grupo-formulario {
+    margin-bottom: var(--espacamento-extra-grande);
+    position: relative; /* Para posicionar a mensagem de erro */
+}
+
+.grupo-formulario__rotulo {
+    display: block;
+    margin-bottom: var(--espacamento-pequeno);
+    font-weight: var(--peso-fonte-medio);
+}
+
+.campo-com-icone {
+    position: relative;
+}
+
+.campo-com-icone__icone {
+    position: absolute;
+    left: var(--espacamento-grande);
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--cor-cinza);
+}
+
+.grupo-formulario__campo {
+    width: 100%;
+    padding: var(--espacamento-medio) var(--espacamento-grande) var(--espacamento-medio) 45px; /* Ajuste para ícone */
+    border: 1px solid var(--cor-cinza-claro);
+    border-radius: var(--borda-arredondada-media);
+    font-size: var(--tamanho-fonte-base);
+    transition: var(--transicao-padrao);
+}
+
+.grupo-formulario__campo:focus {
+    outline: none;
+    border-color: var(--cor-primaria);
+    box-shadow: 0 0 0 3px rgba(67, 97, 238, 0.1);
+}
+
+.grupo-formulario__campo.campo--invalido {
+    border-color: var(--cor-erro);
+}
+
+.grupo-formulario__erro {
+    font-size: var(--tamanho-fonte-pequena);
+    color: var(--cor-erro);
+    margin-top: var(--espacamento-pequeno);
+    display: block;
+    position: absolute;
+    bottom: -1.5rem; /* Ajuste para posicionar abaixo do campo */
+    left: 0;
+}
+
+.alternar-senha {
+    position: absolute;
+    right: var(--espacamento-grande);
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--cor-cinza);
+    cursor: pointer;
+    padding: 0; /* Remover padding padrão do botão */
+}
+
+.alternar-senha__icone {
+    font-size: var(--tamanho-fonte-base);
+}
+
+.forca-senha {
+    margin-top: var(--espacamento-pequeno);
+}
+
+.forca-senha__barra {
+    width: 100%;
+    height: 5px;
+    background: var(--cor-cinza-claro);
+    border-radius: var(--borda-arredondada-pequena);
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+
+.forca-senha__preenchimento {
+    height: 100%;
+    width: 0;
+    background: var(--cor-erro); /* Cor inicial */
+    border-radius: var(--borda-arredondada-pequena);
+    transition: var(--transicao-padrao);
+}
+
+.forca-senha__texto {
+    font-size: var(--tamanho-fonte-pequena);
+    color: var(--cor-cinza);
+}
+
+.grupo-formulario--checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--espacamento-medio);
+    margin-bottom: var(--espacamento-extra-grande);
+}
+
+.grupo-formulario__checkbox {
+    margin-top: 3px; /* Alinhar com o texto */
+    flex-shrink: 0; /* Evita que o checkbox encolha */
+}
+
+.grupo-formulario__rotulo-checkbox {
+    font-size: var(--tamanho-fonte-base);
+    color: var(--cor-texto-principal);
+}
+
+.link-texto {
+    color: var(--cor-primaria);
+    text-decoration: none;
+}
+
+.link-texto:hover {
+    text-decoration: underline;
+}
+
+/* Botões */
+.botao {
+    padding: var(--espacamento-medio) var(--espacamento-extra-grande);
+    border-radius: var(--borda-arredondada-media);
+    border: none;
+    font-weight: var(--peso-fonte-semi-negrito);
+    cursor: pointer;
+    transition: var(--transicao-padrao);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--espacamento-pequeno);
+    text-decoration: none; /* Para botões que podem ser links */
+}
+
+.botao--primario {
+    background: var(--cor-primaria);
+    color: white;
+}
+
+.botao--primario:hover {
+    background: var(--cor-primaria-escura);
+}
+
+.botao--completo {
+    width: 100%;
+}
+
+.botao--social {
+    width: 100%;
+    background: white;
+    border: 1px solid var(--cor-cinza-claro);
+    margin-bottom: var(--espacamento-medio);
+    color: var(--cor-texto-principal);
+}
+
+.botao--social:hover {
+    background: var(--cor-clara);
+}
+
+.botao--social__icone {
+    font-size: var(--tamanho-fonte-base);
+}
+
+.botao--google:hover {
+    border-color: #DB4437; /* Cor do Google */
+    color: #DB4437;
+}
+
+.botao--facebook:hover {
+    border-color: #4267B2; /* Cor do Facebook */
+    color: #4267B2;
+}
+
+.divisor {
+    display: flex;
+    align-items: center;
+    margin: var(--espacamento-secao) 0;
+    color: var(--cor-cinza);
+}
+
+.divisor::before,
+.divisor::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: var(--cor-cinza-claro);
+}
+
+.divisor__texto {
+    padding: 0 var(--espacamento-grande);
+}
+
+.links-autenticacao {
+    text-align: center;
+}
+
+.links-autenticacao__link {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-weight: var(--peso-fonte-semi-negrito);
+}
+
+.links-autenticacao__link:hover {
+    text-decoration: underline;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .pagina-cadastro {
+        flex-direction: column;
+        height: auto;
+        margin: var(--espacamento-extra-grande);
+    }
+    
+    .pagina-cadastro__secao-esquerda {
+        padding: var(--espacamento-secao-maior);
+        text-align: center;
+    }
+    
+    .conteudo-cadastro__titulo {
+        font-size: 1.8rem;
+    }
+
+    .conteudo-cadastro__imagem {
+        max-width: 80%;
+        margin: var(--espacamento-extra-grande) auto 0;
+    }
+    
+    .linha-formulario {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .pagina-cadastro__secao-direita {
+        padding: var(--espacamento-secao-maior);
+    }
+}
+
+/* Acessibilidade */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
