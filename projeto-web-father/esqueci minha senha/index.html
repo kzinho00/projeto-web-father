@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Father - Recuperar Senha</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="auth-container">
+        <div class="auth-left">
+            <div class="auth-logo">
+                <i class="fas fa-graduation-cap"></i>
+                <h1>Web Father</h1>
+            </div>
+            <div class="auth-content">
+                <h2>Recupere sua conta</h2>
+                <p>Digite seu e-mail para receber instruções de redefinição de senha.</p>
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/bb8f5b89-b9e6-4632-8fac-50ec52918bd3.png" alt="Ilustração de uma pessoa com uma chave e um cadeado representando recuperação de acesso" class="auth-image">
+            </div>
+        </div>
+        
+        <div class="auth-right">
+            <div class="auth-form-container">
+                <div class="auth-form-header">
+                    <h2>Esqueceu sua senha?</h2>
+                    <p>Não se preocupe! Insira seu e-mail abaixo para redefinir sua senha.</p>
+                </div>
+                
+                <form class="auth-form">
+                    <div class="form-group">
+                        <label for="email">E-mail</label>
+                        <div class="input-with-icon">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="email" placeholder="seu@email.com" required>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-full">Enviar instruções</button>
+                </form>
+                
+                <div class="auth-links">
+                    <p>Lembrou sua senha? <a href="#" class="auth-link">Fazer login</a></p>
+                    <p>Não tem uma conta? <a href="#" class="auth-link">Criar conta</a></p>
+                </div>
+                
+                <div class="auth-alert">
+                    <i class="fas fa-info-circle"></i>
+                    <p>Um e-mail com instruções será enviado para o endereço fornecido. Verifique sua caixa de spam se não encontrar em sua caixa de entrada.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
